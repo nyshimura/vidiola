@@ -1,0 +1,92 @@
+[
+  {
+    "id": "hook",
+    "clip": "c1",
+    "in": 27.18,
+    "out": 29.50,
+    "zoom": 1.50,
+    "cx": 0.42,
+    "cy": 0.30,
+    "line": "Até que nos olhamos..."
+  },
+  {
+    "id": "confissao",
+    "clip": "c1",
+    "in": 31.50,
+    "out": 33.50,
+    "zoom": 1.75,
+    "cx": 0.40,
+    "cy": 0.28,
+    "line": "confissão de criança."
+  },
+  {
+    "id": "maos_1",
+    "clip": "c1",
+    "in": 35.68,
+    "out": 40.30,
+    "zoom": 1.35,
+    "cx": 0.44,
+    "cy": 0.32,
+    "line": "Não falamos nada, apenas as mãos que se tocaram,"
+  },
+  {
+    "id": "maos_2",
+    "clip": "c1",
+    "in": 40.74,
+    "out": 44.10,
+    "zoom": 1.65,
+    "cx": 0.45,
+    "cy": 0.30,
+    "line": "entrelaçando-se uma na outra..."
+  },
+  {
+    "id": "mundo",
+    "clip": "c1",
+    "in": 46.90,
+    "out": 49.35,
+    "zoom": 1.80,
+    "cx": 0.44,
+    "cy": 0.28,
+    "line": "Tínhamos um mundo em nossas mãos."
+  },
+  {
+    "id": "capitu_chamado",
+    "clip": "c1",
+    "in": 50.96,
+    "out": 52.20,
+    "zoom": 1.20,
+    "cx": 0.55,
+    "cy": 0.32,
+    "line": "CAPITU!"
+  },
+  {
+    "id": "olhe",
+    "clip": "c1",
+    "in": 63.24,
+    "out": 64.10,
+    "zoom": 1.40,
+    "cx": 0.52,
+    "cy": 0.32,
+    "line": "Olhe."
+  },
+  {
+    "id": "catorze",
+    "clip": "c1",
+    "in": 64.82,
+    "out": 67.30,
+    "zoom": 1.55,
+    "cx": 0.46,
+    "cy": 0.30,
+    "line": "Ela tem apenas catorze anos..."
+  },
+  {
+    "id": "dezessete",
+    "clip": "c1",
+    "in": 67.96,
+    "out": 71.10,
+    "zoom": 1.75,
+    "cx": 0.50,
+    "cy": 0.28,
+    "line": "mas parece dezessete!"
+  }
+]

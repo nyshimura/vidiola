@@ -1,0 +1,82 @@
+[
+  {
+    "id": "hook",
+    "clip": "c2",
+    "in": 5.0,
+    "out": 7.8,
+    "zoom": 1.15,
+    "cx": 0.5,
+    "cy": 0.42,
+    "line": "QUER APRENDER ESSAS COREOGRAFIAS?"
+  },
+  {
+    "id": "curso",
+    "clip": "c1",
+    "in": 1165.0,
+    "out": 1167.8,
+    "zoom": 1.05,
+    "cx": 0.52,
+    "cy": 0.42,
+    "line": "CURSO DE DANÇA K-POP DO CCRN!"
+  },
+  {
+    "id": "palco",
+    "clip": "c2",
+    "in": 34.0,
+    "out": 36.8,
+    "zoom": 1.2,
+    "cx": 0.5,
+    "cy": 0.4,
+    "line": "DO BÁSICO AO PALCO"
+  },
+  {
+    "id": "energia",
+    "clip": "c1",
+    "in": 797.0,
+    "out": 799.8,
+    "zoom": 1.1,
+    "cx": 0.52,
+    "cy": 0.42,
+    "line": "ENERGIA • RITMO • ATITUDE"
+  },
+  {
+    "id": "workshop",
+    "clip": "c2",
+    "in": 84.0,
+    "out": 86.8,
+    "zoom": 1.22,
+    "cx": 0.48,
+    "cy": 0.4,
+    "line": "WORKSHOP MUNDO ASIÁTICO"
+  },
+  {
+    "id": "aulas",
+    "clip": "c1",
+    "in": 1043.0,
+    "out": 1045.8,
+    "zoom": 1.15,
+    "cx": 0.5,
+    "cy": 0.4,
+    "line": "AULAS PRESENCIAIS NO CCRN"
+  },
+  {
+    "id": "vagas",
+    "clip": "c2",
+    "in": 202.0,
+    "out": 204.8,
+    "zoom": 1.18,
+    "cx": 0.5,
+    "cy": 0.42,
+    "line": "VAGAS ABERTAS! GARANTA A SUA"
+  },
+  {
+    "id": "cta",
+    "clip": "c1",
+    "in": 1104.0,
+    "out": 1106.8,
+    "zoom": 1.1,
+    "cx": 0.5,
+    "cy": 0.4,
+    "line": "ACESSE CCRN.COM.BR"
+  }
+]

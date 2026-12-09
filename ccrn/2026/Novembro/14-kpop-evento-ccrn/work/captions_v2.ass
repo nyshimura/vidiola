@@ -1,0 +1,22 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: KPOP,Arial Black,48,&H00FFFFFF,&H008AE6FD,&H001E039A,&HCC9A031E,-1,0,0,0,100,100,0,0,3,10,0,2,60,110,505,1
+Style: KPOP_GOLD,Arial Black,50,&H008AE6FD,&H00FFFFFF,&H001A1A1A,&HCC1A1A1A,-1,0,0,0,100,100,0,0,3,10,0,2,60,110,505,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:02.52,KPOP,,0,0,0,,OLHA COMO FOI O MUNDO ASIÁTICO!
+Dialogue: 0,0:00:02.52,0:00:05.04,KPOP,,0,0,0,,WORKSHOP DE DANÇA K-POP DO CCRN
+Dialogue: 0,0:00:05.04,0:00:07.56,KPOP,,0,0,0,,PASSOS E COREOGRAFIAS INCRÍVEIS
+Dialogue: 0,0:00:07.56,0:00:10.08,KPOP,,0,0,0,,MUITA ENERGIA NO PALCO!
+Dialogue: 0,0:00:10.08,0:00:12.60,KPOP,,0,0,0,,DO WORKSHOP PARA A APRESENTAÇÃO
+Dialogue: 0,0:00:12.60,0:00:15.12,KPOP,,0,0,0,,TODO MUNDO NO RITMO!
+Dialogue: 0,0:00:15.12,0:00:17.64,KPOP_GOLD,,0,0,0,,NEM A CHUVA PAROU O PÚBLICO!
+Dialogue: 0,0:00:17.64,0:00:20.44,KPOP_GOLD,,0,0,0,,VEM PRO K-POP DO CCRN! CCRN.COM.BR

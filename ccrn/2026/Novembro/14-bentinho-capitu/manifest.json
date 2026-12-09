@@ -1,0 +1,1159 @@
+{
+  "slug": "14-bentinho-capitu",
+  "source_dir": "C:\\Users\\nyshi\\Desktop\\Videos CCRN",
+  "output_dir": "C:\\xampp\\htdocs\\socialmidia\\ccrn\\2026\\Novembro",
+  "project_dir": "C:\\xampp\\htdocs\\socialmidia\\ccrn\\2026\\Novembro\\14-bentinho-capitu",
+  "clips": [
+    {
+      "file": "bruto.mp4",
+      "path": "C:\\Users\\nyshi\\Desktop\\Videos CCRN\\bruto.mp4",
+      "duration": 116.713,
+      "width": 1920,
+      "height": 1080,
+      "fps": 30.0,
+      "audio_channels": 2,
+      "audio_layout": "stereo",
+      "id": "c1",
+      "silences": [
+        {
+          "start": 0.0,
+          "end": 0.425,
+          "duration": 0.425
+        },
+        {
+          "start": 1.152,
+          "end": 5.542,
+          "duration": 4.39
+        },
+        {
+          "start": 5.803,
+          "end": 12.539,
+          "duration": 6.736
+        },
+        {
+          "start": 15.141,
+          "end": 16.379,
+          "duration": 1.238
+        },
+        {
+          "start": 16.639,
+          "end": 17.272,
+          "duration": 0.632
+        },
+        {
+          "start": 17.283,
+          "end": 17.655,
+          "duration": 0.372
+        },
+        {
+          "start": 18.355,
+          "end": 19.444,
+          "duration": 1.089
+        },
+        {
+          "start": 19.703,
+          "end": 21.672,
+          "duration": 1.969
+        },
+        {
+          "start": 23.18,
+          "end": 23.67,
+          "duration": 0.491
+        },
+        {
+          "start": 25.743,
+          "end": 29.018,
+          "duration": 3.274
+        },
+        {
+          "start": 29.087,
+          "end": 32.615,
+          "duration": 3.528
+        },
+        {
+          "start": 32.616,
+          "end": 36.224,
+          "duration": 3.609
+        },
+        {
+          "start": 37.396,
+          "end": 38.25,
+          "duration": 0.854
+        },
+        {
+          "start": 39.07,
+          "end": 39.845,
+          "duration": 0.775
+        },
+        {
+          "start": 40.021,
+          "end": 41.52,
+          "duration": 1.498
+        },
+        {
+          "start": 42.169,
+          "end": 42.977,
+          "duration": 0.808
+        },
+        {
+          "start": 43.481,
+          "end": 47.132,
+          "duration": 3.65
+        },
+        {
+          "start": 47.456,
+          "end": 47.822,
+          "duration": 0.366
+        },
+        {
+          "start": 48.415,
+          "end": 49.107,
+          "duration": 0.692
+        },
+        {
+          "start": 49.302,
+          "end": 51.418,
+          "duration": 2.116
+        },
+        {
+          "start": 51.476,
+          "end": 51.922,
+          "duration": 0.446
+        },
+        {
+          "start": 52.166,
+          "end": 53.115,
+          "duration": 0.949
+        },
+        {
+          "start": 54.261,
+          "end": 54.726,
+          "duration": 0.465
+        },
+        {
+          "start": 57.353,
+          "end": 57.817,
+          "duration": 0.464
+        },
+        {
+          "start": 58.109,
+          "end": 58.9,
+          "duration": 0.791
+        },
+        {
+          "start": 62.025,
+          "end": 63.514,
+          "duration": 1.489
+        },
+        {
+          "start": 63.686,
+          "end": 65.068,
+          "duration": 1.382
+        },
+        {
+          "start": 65.291,
+          "end": 66.069,
+          "duration": 0.778
+        },
+        {
+          "start": 66.139,
+          "end": 67.145,
+          "duration": 1.006
+        },
+        {
+          "start": 67.15,
+          "end": 68.89,
+          "duration": 1.74
+        },
+        {
+          "start": 71.229,
+          "end": 72.682,
+          "duration": 1.454
+        },
+        {
+          "start": 77.332,
+          "end": 78.337,
+          "duration": 1.006
+        },
+        {
+          "start": 78.875,
+          "end": 80.509,
+          "duration": 1.633
+        },
+        {
+          "start": 81.52,
+          "end": 82.273,
+          "duration": 0.753
+        }
+      ],
+      "contact_sheet": "work\\sheet_c1.jpg",
+      "transcript": {
+        "engine": "faster-whisper:base",
+        "language": "pt",
+        "words": [
+          {
+            "idx": 0,
+            "word": "É",
+            "start": 0.0,
+            "end": 0.4
+          },
+          {
+            "idx": 1,
+            "word": "só",
+            "start": 0.4,
+            "end": 0.58
+          },
+          {
+            "idx": 2,
+            "word": "uma",
+            "start": 0.58,
+            "end": 0.74
+          },
+          {
+            "idx": 3,
+            "word": "notícia.",
+            "start": 0.74,
+            "end": 1.24
+          },
+          {
+            "idx": 4,
+            "word": "Não,",
+            "start": 1.58,
+            "end": 1.74
+          },
+          {
+            "idx": 5,
+            "word": "não",
+            "start": 1.86,
+            "end": 1.94
+          },
+          {
+            "idx": 6,
+            "word": "se",
+            "start": 1.94,
+            "end": 2.08
+          },
+          {
+            "idx": 7,
+            "word": "você",
+            "start": 2.08,
+            "end": 2.22
+          },
+          {
+            "idx": 8,
+            "word": "não",
+            "start": 2.22,
+            "end": 2.32
+          },
+          {
+            "idx": 9,
+            "word": "se",
+            "start": 2.32,
+            "end": 2.54
+          },
+          {
+            "idx": 10,
+            "word": "você",
+            "start": 2.54,
+            "end": 2.7
+          },
+          {
+            "idx": 11,
+            "word": "quem?",
+            "start": 2.7,
+            "end": 2.84
+          },
+          {
+            "idx": 12,
+            "word": "Sabe,",
+            "start": 4.68,
+            "end": 5.2
+          },
+          {
+            "idx": 13,
+            "word": "sabe",
+            "start": 5.34,
+            "end": 5.42
+          },
+          {
+            "idx": 14,
+            "word": "o",
+            "start": 5.42,
+            "end": 5.42
+          },
+          {
+            "idx": 15,
+            "word": "que",
+            "start": 5.42,
+            "end": 5.54
+          },
+          {
+            "idx": 16,
+            "word": "eu",
+            "start": 5.54,
+            "end": 5.88
+          },
+          {
+            "idx": 17,
+            "word": "tenho?",
+            "start": 5.88,
+            "end": 5.88
+          },
+          {
+            "idx": 18,
+            "word": "É",
+            "start": 8.06,
+            "end": 8.58
+          },
+          {
+            "idx": 19,
+            "word": "que...",
+            "start": 8.58,
+            "end": 9.1
+          },
+          {
+            "idx": 20,
+            "word": "Beleza.",
+            "start": 10.46,
+            "end": 10.98
+          },
+          {
+            "idx": 21,
+            "word": "Beleza.",
+            "start": 14.34,
+            "end": 14.86
+          },
+          {
+            "idx": 22,
+            "word": "E",
+            "start": 16.02,
+            "end": 16.54
+          },
+          {
+            "idx": 23,
+            "word": "ser...",
+            "start": 16.54,
+            "end": 17.06
+          },
+          {
+            "idx": 24,
+            "word": "em",
+            "start": 17.06,
+            "end": 17.34
+          },
+          {
+            "idx": 25,
+            "word": "ocoração.",
+            "start": 17.34,
+            "end": 18.24
+          },
+          {
+            "idx": 26,
+            "word": "Vou",
+            "start": 21.2,
+            "end": 21.72
+          },
+          {
+            "idx": 27,
+            "word": "ter",
+            "start": 21.72,
+            "end": 21.96
+          },
+          {
+            "idx": 28,
+            "word": "para",
+            "start": 21.96,
+            "end": 22.36
+          },
+          {
+            "idx": 29,
+            "word": "ela",
+            "start": 22.36,
+            "end": 22.9
+          },
+          {
+            "idx": 30,
+            "word": "que",
+            "start": 22.9,
+            "end": 23.68
+          },
+          {
+            "idx": 31,
+            "word": "desfaleçava",
+            "start": 23.68,
+            "end": 24.5
+          },
+          {
+            "idx": 32,
+            "word": "o",
+            "start": 24.5,
+            "end": 24.76
+          },
+          {
+            "idx": 33,
+            "word": "ano",
+            "start": 24.76,
+            "end": 24.84
+          },
+          {
+            "idx": 34,
+            "word": "e",
+            "start": 24.84,
+            "end": 25.08
+          },
+          {
+            "idx": 35,
+            "word": "o",
+            "start": 25.08,
+            "end": 25.08
+          },
+          {
+            "idx": 36,
+            "word": "ano",
+            "start": 25.08,
+            "end": 25.08
+          },
+          {
+            "idx": 37,
+            "word": "e",
+            "start": 25.08,
+            "end": 25.14
+          },
+          {
+            "idx": 38,
+            "word": "o",
+            "start": 25.14,
+            "end": 25.14
+          },
+          {
+            "idx": 39,
+            "word": "ano",
+            "start": 25.14,
+            "end": 25.22
+          },
+          {
+            "idx": 40,
+            "word": "e",
+            "start": 25.22,
+            "end": 25.28
+          },
+          {
+            "idx": 41,
+            "word": "o",
+            "start": 25.28,
+            "end": 25.28
+          },
+          {
+            "idx": 42,
+            "word": "ano",
+            "start": 25.28,
+            "end": 25.28
+          },
+          {
+            "idx": 43,
+            "word": "e",
+            "start": 25.28,
+            "end": 25.52
+          },
+          {
+            "idx": 44,
+            "word": "o",
+            "start": 25.52,
+            "end": 25.62
+          },
+          {
+            "idx": 45,
+            "word": "ano",
+            "start": 25.62,
+            "end": 25.62
+          },
+          {
+            "idx": 46,
+            "word": "e",
+            "start": 25.62,
+            "end": 26.0
+          },
+          {
+            "idx": 47,
+            "word": "o",
+            "start": 26.0,
+            "end": 26.0
+          },
+          {
+            "idx": 48,
+            "word": "ano.",
+            "start": 26.0,
+            "end": 26.0
+          },
+          {
+            "idx": 49,
+            "word": "Até",
+            "start": 27.24,
+            "end": 28.28
+          },
+          {
+            "idx": 50,
+            "word": "que",
+            "start": 28.28,
+            "end": 28.46
+          },
+          {
+            "idx": 51,
+            "word": "nos",
+            "start": 28.46,
+            "end": 28.72
+          },
+          {
+            "idx": 52,
+            "word": "olhamos,",
+            "start": 28.72,
+            "end": 29.4
+          },
+          {
+            "idx": 53,
+            "word": "confissão",
+            "start": 31.56,
+            "end": 32.6
+          },
+          {
+            "idx": 54,
+            "word": "de",
+            "start": 32.6,
+            "end": 32.84
+          },
+          {
+            "idx": 55,
+            "word": "criança.",
+            "start": 32.84,
+            "end": 33.38
+          },
+          {
+            "idx": 56,
+            "word": "Não",
+            "start": 35.74,
+            "end": 36.26
+          },
+          {
+            "idx": 57,
+            "word": "falamos",
+            "start": 36.26,
+            "end": 36.78
+          },
+          {
+            "idx": 58,
+            "word": "nada,",
+            "start": 36.78,
+            "end": 37.3
+          },
+          {
+            "idx": 59,
+            "word": "apenas",
+            "start": 38.08,
+            "end": 38.38
+          },
+          {
+            "idx": 60,
+            "word": "as",
+            "start": 38.38,
+            "end": 38.7
+          },
+          {
+            "idx": 61,
+            "word": "mãos",
+            "start": 38.7,
+            "end": 39.18
+          },
+          {
+            "idx": 62,
+            "word": "que",
+            "start": 39.18,
+            "end": 39.36
+          },
+          {
+            "idx": 63,
+            "word": "se",
+            "start": 39.36,
+            "end": 39.5
+          },
+          {
+            "idx": 64,
+            "word": "tocaram,",
+            "start": 39.5,
+            "end": 40.22
+          },
+          {
+            "idx": 65,
+            "word": "em",
+            "start": 40.8,
+            "end": 41.3
+          },
+          {
+            "idx": 66,
+            "word": "relaçando,",
+            "start": 41.3,
+            "end": 42.3
+          },
+          {
+            "idx": 67,
+            "word": "na",
+            "start": 42.54,
+            "end": 42.72
+          },
+          {
+            "idx": 68,
+            "word": "outra...",
+            "start": 42.72,
+            "end": 44.0
+          },
+          {
+            "idx": 69,
+            "word": "Tínhamos",
+            "start": 46.96,
+            "end": 47.48
+          },
+          {
+            "idx": 70,
+            "word": "um",
+            "start": 47.48,
+            "end": 47.7
+          },
+          {
+            "idx": 71,
+            "word": "mundo",
+            "start": 47.7,
+            "end": 48.04
+          },
+          {
+            "idx": 72,
+            "word": "em",
+            "start": 48.04,
+            "end": 48.16
+          },
+          {
+            "idx": 73,
+            "word": "nossas",
+            "start": 48.16,
+            "end": 48.58
+          },
+          {
+            "idx": 74,
+            "word": "mãos.",
+            "start": 48.58,
+            "end": 49.22
+          },
+          {
+            "idx": 75,
+            "word": "Capitú!",
+            "start": 51.02,
+            "end": 52.06
+          },
+          {
+            "idx": 76,
+            "word": "Sophai!",
+            "start": 53.06,
+            "end": 54.12
+          },
+          {
+            "idx": 77,
+            "word": "Num",
+            "start": 54.7,
+            "end": 54.86
+          },
+          {
+            "idx": 78,
+            "word": "medida",
+            "start": 54.86,
+            "end": 55.52
+          },
+          {
+            "idx": 79,
+            "word": "que",
+            "start": 55.52,
+            "end": 56.08
+          },
+          {
+            "idx": 80,
+            "word": "está",
+            "start": 56.08,
+            "end": 56.5
+          },
+          {
+            "idx": 81,
+            "word": "jogando,",
+            "start": 56.5,
+            "end": 57.38
+          },
+          {
+            "idx": 82,
+            "word": "sei",
+            "start": 57.78,
+            "end": 57.92
+          },
+          {
+            "idx": 83,
+            "word": "-lhes.",
+            "start": 57.92,
+            "end": 58.42
+          },
+          {
+            "idx": 84,
+            "word": "Estamos",
+            "start": 58.78,
+            "end": 59.62
+          },
+          {
+            "idx": 85,
+            "word": "mais",
+            "start": 59.62,
+            "end": 59.94
+          },
+          {
+            "idx": 86,
+            "word": "bem",
+            "start": 59.94,
+            "end": 60.1
+          },
+          {
+            "idx": 87,
+            "word": "de",
+            "start": 60.1,
+            "end": 60.32
+          },
+          {
+            "idx": 88,
+            "word": "um",
+            "start": 60.32,
+            "end": 60.46
+          },
+          {
+            "idx": 89,
+            "word": "ano",
+            "start": 60.46,
+            "end": 60.64
+          },
+          {
+            "idx": 90,
+            "word": "e",
+            "start": 60.64,
+            "end": 60.9
+          },
+          {
+            "idx": 91,
+            "word": "de",
+            "start": 60.9,
+            "end": 61.04
+          },
+          {
+            "idx": 92,
+            "word": "um",
+            "start": 61.04,
+            "end": 61.2
+          },
+          {
+            "idx": 93,
+            "word": "logo",
+            "start": 61.2,
+            "end": 61.6
+          },
+          {
+            "idx": 94,
+            "word": "ali.",
+            "start": 61.6,
+            "end": 62.12
+          },
+          {
+            "idx": 95,
+            "word": "Olhe.",
+            "start": 63.3,
+            "end": 63.98
+          },
+          {
+            "idx": 96,
+            "word": "Ela",
+            "start": 64.88,
+            "end": 65.3
+          },
+          {
+            "idx": 97,
+            "word": "tem",
+            "start": 65.3,
+            "end": 65.62
+          },
+          {
+            "idx": 98,
+            "word": "apenas",
+            "start": 65.62,
+            "end": 66.24
+          },
+          {
+            "idx": 99,
+            "word": "carcuz.",
+            "start": 66.24,
+            "end": 67.18
+          },
+          {
+            "idx": 100,
+            "word": "Mas",
+            "start": 68.02,
+            "end": 69.04
+          },
+          {
+            "idx": 101,
+            "word": "parece",
+            "start": 69.04,
+            "end": 69.7
+          },
+          {
+            "idx": 102,
+            "word": "17.",
+            "start": 69.7,
+            "end": 70.94
+          },
+          {
+            "idx": 103,
+            "word": "Padre.",
+            "start": 75.68,
+            "end": 76.56
+          },
+          {
+            "idx": 104,
+            "word": "Padre.",
+            "start": 80.24,
+            "end": 80.92
+          },
+          {
+            "idx": 105,
+            "word": "Padre.",
+            "start": 81.76,
+            "end": 82.44
+          },
+          {
+            "idx": 106,
+            "word": "Pai",
+            "start": 82.44,
+            "end": 82.44
+          },
+          {
+            "idx": 107,
+            "word": "de",
+            "start": 82.44,
+            "end": 82.78
+          },
+          {
+            "idx": 108,
+            "word": "caldo.",
+            "start": 82.78,
+            "end": 83.14
+          },
+          {
+            "idx": 109,
+            "word": "Padre",
+            "start": 86.48,
+            "end": 87.16
+          },
+          {
+            "idx": 110,
+            "word": "é",
+            "start": 87.16,
+            "end": 87.3
+          },
+          {
+            "idx": 111,
+            "word": "uma",
+            "start": 87.3,
+            "end": 87.5
+          },
+          {
+            "idx": 112,
+            "word": "vida",
+            "start": 87.5,
+            "end": 87.8
+          },
+          {
+            "idx": 113,
+            "word": "simples.",
+            "start": 87.8,
+            "end": 88.36
+          },
+          {
+            "idx": 114,
+            "word": "Ele",
+            "start": 91.24,
+            "end": 91.92
+          },
+          {
+            "idx": 115,
+            "word": "é",
+            "start": 91.92,
+            "end": 92.1
+          },
+          {
+            "idx": 116,
+            "word": "uma",
+            "start": 92.1,
+            "end": 92.28
+          },
+          {
+            "idx": 117,
+            "word": "polvo.",
+            "start": 92.28,
+            "end": 92.82
+          },
+          {
+            "idx": 118,
+            "word": "A",
+            "start": 94.96,
+            "end": 95.44
+          },
+          {
+            "idx": 119,
+            "word": "raza",
+            "start": 95.44,
+            "end": 95.6
+          },
+          {
+            "idx": 120,
+            "word": "correta,",
+            "start": 95.6,
+            "end": 96.12
+          },
+          {
+            "idx": 121,
+            "word": "ele",
+            "start": 96.14,
+            "end": 96.28
+          },
+          {
+            "idx": 122,
+            "word": "ainda",
+            "start": 96.28,
+            "end": 96.48
+          },
+          {
+            "idx": 123,
+            "word": "estava",
+            "start": 96.48,
+            "end": 96.7
+          },
+          {
+            "idx": 124,
+            "word": "à",
+            "start": 96.7,
+            "end": 97.18
+          },
+          {
+            "idx": 125,
+            "word": "polvo,",
+            "start": 97.18,
+            "end": 97.34
+          },
+          {
+            "idx": 126,
+            "word": "então,",
+            "start": 97.54,
+            "end": 97.72
+          },
+          {
+            "idx": 127,
+            "word": "era",
+            "start": 97.82,
+            "end": 97.92
+          },
+          {
+            "idx": 128,
+            "word": "de",
+            "start": 97.92,
+            "end": 98.02
+          },
+          {
+            "idx": 129,
+            "word": "frasco.",
+            "start": 98.02,
+            "end": 98.48
+          },
+          {
+            "idx": 130,
+            "word": "Um",
+            "start": 101.24,
+            "end": 101.88
+          },
+          {
+            "idx": 131,
+            "word": "dia,",
+            "start": 101.88,
+            "end": 102.14
+          },
+          {
+            "idx": 132,
+            "word": "a",
+            "start": 102.96,
+            "end": 103.64
+          },
+          {
+            "idx": 133,
+            "word": "razeira",
+            "start": 103.64,
+            "end": 104.2
+          },
+          {
+            "idx": 134,
+            "word": "de",
+            "start": 104.2,
+            "end": 104.42
+          },
+          {
+            "idx": 135,
+            "word": "ser",
+            "start": 104.42,
+            "end": 104.64
+          },
+          {
+            "idx": 136,
+            "word": "seu",
+            "start": 104.64,
+            "end": 104.96
+          },
+          {
+            "idx": 137,
+            "word": "chefe,",
+            "start": 104.96,
+            "end": 105.54
+          },
+          {
+            "idx": 138,
+            "word": "foi",
+            "start": 106.18,
+            "end": 107.26
+          },
+          {
+            "idx": 139,
+            "word": "uma",
+            "start": 107.26,
+            "end": 107.5
+          },
+          {
+            "idx": 140,
+            "word": "morte,",
+            "start": 107.5,
+            "end": 108.12
+          },
+          {
+            "idx": 141,
+            "word": "uma",
+            "start": 109.42,
+            "end": 109.58
+          },
+          {
+            "idx": 142,
+            "word": "raja",
+            "start": 109.58,
+            "end": 110.18
+          },
+          {
+            "idx": 143,
+            "word": "por",
+            "start": 110.18,
+            "end": 110.66
+          },
+          {
+            "idx": 144,
+            "word": "dentro",
+            "start": 110.66,
+            "end": 111.04
+          },
+          {
+            "idx": 145,
+            "word": "de",
+            "start": 111.04,
+            "end": 111.76
+          },
+          {
+            "idx": 146,
+            "word": "um",
+            "start": 111.76,
+            "end": 112.14
+          },
+          {
+            "idx": 147,
+            "word": "dedo",
+            "start": 112.14,
+            "end": 112.28
+          },
+          {
+            "idx": 148,
+            "word": "de",
+            "start": 112.28,
+            "end": 112.6
+          },
+          {
+            "idx": 149,
+            "word": "rádio,",
+            "start": 112.6,
+            "end": 112.86
+          },
+          {
+            "idx": 150,
+            "word": "a",
+            "start": 113.14,
+            "end": 113.3
+          },
+          {
+            "idx": 151,
+            "word": "apontência",
+            "start": 113.3,
+            "end": 113.82
+          },
+          {
+            "idx": 152,
+            "word": "de",
+            "start": 113.82,
+            "end": 114.1
+          },
+          {
+            "idx": 153,
+            "word": "uma",
+            "start": 114.1,
+            "end": 114.28
+          },
+          {
+            "idx": 154,
+            "word": "flor,",
+            "start": 114.28,
+            "end": 114.56
+          },
+          {
+            "idx": 155,
+            "word": "a",
+            "start": 114.8,
+            "end": 114.8
+          },
+          {
+            "idx": 156,
+            "word": "vez",
+            "start": 114.8,
+            "end": 114.9
+          },
+          {
+            "idx": 157,
+            "word": "com",
+            "start": 114.9,
+            "end": 115.08
+          },
+          {
+            "idx": 158,
+            "word": "estabilidades",
+            "start": 115.08,
+            "end": 115.92
+          },
+          {
+            "idx": 159,
+            "word": "passados.",
+            "start": 115.92,
+            "end": 116.54
+          }
+        ],
+        "text": "É só uma notícia. Não, não se você não se você quem? Sabe, sabe o que eu tenho? É que... Beleza. Beleza. E ser... em ocoração. Vou ter para ela que desfaleçava o ano e o ano e o ano e o ano e o ano e o ano. Até que nos olhamos, confissão de criança. Não falamos nada, apenas as mãos que se tocaram, em relaçando, na outra... Tínhamos um mundo em nossas mãos. Capitú! Sophai! Num medida que está jogando, sei-lhes. Estamos mais bem de um ano e de um logo ali. Olhe. Ela tem apenas carcuz. Mas parece 17. Padre. Padre. Padre. Pai de caldo. Padre é uma vida simples. Ele é uma polvo. A raza correta, ele ainda estava à polvo, então, era de frasco. Um dia, a razeira de ser seu chefe, foi uma morte, uma raja por dentro de um dedo de rádio, a apontência de uma flor, a vez com estabilidades passados."
+      }
+    }
+  ]
+}

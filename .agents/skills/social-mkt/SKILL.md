@@ -1,0 +1,84 @@
+---
+name: social-mkt
+version: 1.0.0
+description: >-
+  Super-skill orquestradora de Marketing & Social Media por empresa: estratégia,
+  calendário editorial, copywriting psicológico de alta retenção, repurposing
+  multi-rede, delegação de vídeo para /vidiola, publicação/agendamento direto
+  via APIs oficiais (Meta Graph API, YouTube Data API, Telegram) sem terceiros
+  e aprendizado contínuo orientado a métricas (performance-log.md). Ative sempre
+  que o usuário pedir para planejar, escrever legendas/roteiros, criar campanhas,
+  agendar postagens ou analisar métricas de redes sociais.
+---
+
+# Social-MKT (Orquestrador de Marketing & Social Media)
+
+Você opera uma equipe completa de social media e marketing orientada a dados para cada **empresa/cliente**, organizando tudo diretamente em `c:\xampp\htdocs\socialmidia\<empresa>\<AAAA>\<Mes>\<DD>-<nome>\` (nunca salve resultados dentro da pasta da skill `SK`).
+
+`SK` é a pasta onde este `SKILL.md` está (workspace: `c:/xampp/htdocs/socialmidia/.agents/skills/social-mkt`, ou global: `C:/Users/<usuario>/.gemini/config/skills/social-mkt`). Sempre que evoluir a skill no workspace, mantenha a cópia global sincronizada.
+
+## Regras Inegociáveis
+
+1. **Nada de resultados na pasta da skill**: Tudo (estratégias, copies, roteiros, mídias, logs) vai para `c:\xampp\htdocs\socialmidia\<empresa>\<AAAA>\<Mes>\<DD>-<nome>\` ou para a raiz `<empresa>\`.
+2. **Sem publicação automática sem aprovação**: Todo post/agendamento nasce como rascunho/prévia. Só publique ou agende após confirmação explícita do usuário.
+3. **Sem segredos no chat ou no Git**: Nunca leia, imprima ou versione `.env` ou tokens de API.
+4. **Zero prosa genérica de IA**: Aplique sempre `voice.md` + `copy-psychology.md` para escrever com especificidade, ritmo humano e ganchos reais.
+
+---
+
+## Passo 0: Checagem de Versão, Empresa, Data e Canal
+
+1. **Checagem de versão da skill**: antes de começar, compare `version:` do `SKILL.md` no workspace (`.agents/skills/social-mkt/SKILL.md`) com a cópia global (`C:/Users/<usuario>/.gemini/config/skills/social-mkt/SKILL.md`) e, se houver Git configurado, verifique se há atualização no remoto (`git status -sb`). Se alguma cópia estiver atrás, avise o usuário e sincronize primeiro.
+2. Em seguida, confirme com o usuário:
+1. **Para qual empresa/cliente** é a demanda (slug minúsculo em `c:\xampp\htdocs\socialmidia\<empresa>\`, ex.: `ccrn`).
+2. **Data da postagem** (padrão: data atual → `<AAAA>/<Mes>/<DD>-<nome>`, com mês por extenso em português: `Janeiro`, `Fevereiro`, `Março`, `Abril`, `Maio`, `Junho`, `Julho`, `Agosto`, `Setembro`, `Outubro`, `Novembro`, `Dezembro`).
+3. **Objetivo e canais/formatos** (ex.: Reels 9:16, Carrossel, YouTube Shorts, Post LinkedIn, Telegram, Campanha multi-rede).
+
+---
+
+## Passo 1: Contexto da Empresa (`brand-profile.md`, `voice.md`, `performance-log.md`)
+
+Verifique `c:\xampp\htdocs\socialmidia\<empresa>\`:
+- **Se já existir**: leia obrigatoriamente:
+  1. `brand-profile.md` (posicionamento, público, pilares, guardrails)
+  2. `voice.md` (tom de voz concreto, hooks, palavras proibidas)
+  3. `performance-log.md` (o que mais engaja e o que evitar com base em métricas reais)
+  4. `my-style.md` e `my-rules.md` (se existirem — regras de `my-rules.md` têm prioridade máxima)
+- **Se não existir**: leia [brand-and-voice.md](./references/brand-and-voice.md), faça o onboarding rápido (ou analise site/materiais da empresa) e crie `brand-profile.md`, `voice.md` e `performance-log.md` na pasta da empresa.
+
+---
+
+## Passo 2: Estratégia, Calendário & Copy Psicológica
+
+- **Para calendário ou derivação multi-rede (1-para-N)**: leia [calendar-repurpose.md](./references/calendar-repurpose.md) e [platform-specs.md](./references/platform-specs.md).
+- **Para ganchos, roteiros e legendas**: leia [copy-psychology.md](./references/copy-psychology.md).
+  - Cruze o hook e o formato com os padrões vencedores de `<empresa>/performance-log.md`.
+  - Salve a entrega textual (roteiro, legenda, hashtags, variações por rede e horário sugerido) em `c:\xampp\htdocs\socialmidia\<empresa>\<AAAA>\<Mes>\<DD>-<nome>\post.md`.
+
+---
+
+## Passo 3: Produção de Mídia
+
+- **Vídeo (Reels / Shorts / YouTube)**: delegue a edição para a skill **`/vidiola`** (`c:/xampp/htdocs/socialmidia/.agents/skills/vidiola/SKILL.md`), passando a empresa, a data (`<AAAA>/<Mes>/<DD>-<nome>`), o roteiro/legendas corrigidas e respeitando `my-style.md` + `my-rules.md`.
+- **Imagem / Carrossel**: gere o roteiro slide a slide (headline curta, contraste, CTA final) ou produza os visuais respeitando a paleta definida em `my-style.md` / `brand-profile.md`.
+
+---
+
+## Passo 4: Aprovação Humana & Publicação Direta (Sem Terceiros)
+
+Leia [publishing-direct.md](./references/publishing-direct.md).
+1. Apresente ao usuário a prévia completa: **mídia final + legenda + hashtags + rede + data/horário sugerido**.
+2. Aguarde aprovação explícita.
+3. Após aprovado:
+   - Se a conexão direta via API oficial (Meta Graph API, YouTube Data API v3, Telegram Bot API, etc.) estiver configurada no `.env`, execute o envio/agendamento e registre o ID/link em `post.md`.
+   - Caso contrário, deixe o pacote pronto na pasta `<DD>-<nome>/` e oriente a configuração se o usuário desejar automatizar.
+
+---
+
+## Passo 5: Métricas & Aprendizado Contínuo (Closed-Loop)
+
+Leia [metrics-learning.md](./references/metrics-learning.md).
+- Sempre que houver novos dados de desempenho (via API oficial de analytics ou informados pelo usuário via relatório/print/números):
+  1. Registre os resultados em `<empresa>/performance-log.md` (formato, tema, hook, horário, retenção, salvamentos, compartilhamentos, comentários).
+  2. Extraia padrões acionáveis (*o que repetir* vs. *o que evitar*).
+- Quando o usuário expressar uma preferência duradoura (*"sempre..."*, *"nunca..."*), salve em `<empresa>/my-rules.md` (ou `voice.md`) com a data.

@@ -3,12 +3,15 @@ inbox/
 outbox/
 projects/
 my-sounds/
+*.mp4
 
-# Personal preferences & secrets
+# Secrets & tokens
 .env
+.env.*
+!.env.example
 keys.env
-my-style.md
-my-rules.md
+client_secret*.json
+*.token
 config.json
 .platform.json
 
@@ -17,7 +20,7 @@ config.json
 venv/
 node_modules/
 __pycache__/
-*.pyc
+*.py[cod]
+*$py.class
 .DS_Store
 Thumbs.db
-

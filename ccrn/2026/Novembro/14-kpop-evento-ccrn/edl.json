@@ -1,0 +1,82 @@
+[
+  {
+    "id": "step_1",
+    "clip": "c1",
+    "in": 797.0,
+    "out": 799.8,
+    "zoom": 1.12,
+    "cx": 0.52,
+    "cy": 0.42,
+    "line": "OLHA COMO FOI O MUNDO ASIÁTICO!"
+  },
+  {
+    "id": "step_2",
+    "clip": "c1",
+    "in": 1043.0,
+    "out": 1045.8,
+    "zoom": 1.15,
+    "cx": 0.5,
+    "cy": 0.4,
+    "line": "WORKSHOP DE DANÇA K-POP DO CCRN"
+  },
+  {
+    "id": "step_3",
+    "clip": "c1",
+    "in": 1104.0,
+    "out": 1106.8,
+    "zoom": 1.1,
+    "cx": 0.5,
+    "cy": 0.4,
+    "line": "PASSOS E COREOGRAFIAS INCRÍVEIS"
+  },
+  {
+    "id": "step_4",
+    "clip": "c1",
+    "in": 1165.0,
+    "out": 1167.8,
+    "zoom": 1.08,
+    "cx": 0.52,
+    "cy": 0.42,
+    "line": "MUITA ENERGIA NO PALCO!"
+  },
+  {
+    "id": "step_5",
+    "clip": "c2",
+    "in": 34.0,
+    "out": 36.8,
+    "zoom": 1.18,
+    "cx": 0.5,
+    "cy": 0.4,
+    "line": "DO WORKSHOP PARA A APRESENTAÇÃO"
+  },
+  {
+    "id": "step_6",
+    "clip": "c2",
+    "in": 151.0,
+    "out": 153.8,
+    "zoom": 1.15,
+    "cx": 0.5,
+    "cy": 0.42,
+    "line": "TODO MUNDO NO RITMO!"
+  },
+  {
+    "id": "step_7_pub",
+    "clip": "c2",
+    "in": 155.5,
+    "out": 158.3,
+    "zoom": 1.05,
+    "cx": 0.5,
+    "cy": 0.5,
+    "line": "NEM A CHUVA PAROU O PÚBLICO!"
+  },
+  {
+    "id": "step_8_end",
+    "clip": "c2",
+    "in": 165.0,
+    "out": 167.8,
+    "zoom": 1.18,
+    "cx": 0.5,
+    "cy": 0.42,
+    "line": "VEM PRO K-POP DO CCRN! CCRN.COM.BR"
+  }
+]

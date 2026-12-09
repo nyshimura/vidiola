@@ -1,0 +1,28 @@
+{
+  "slug": "14-kpop-evento-ccrn",
+  "source_dir": "c:\\Users\\nyshi\\Desktop\\Videos CCRN",
+  "output_dir": "c:\\xampp\\htdocs\\socialmidia\\ccrn\\2026\\Novembro",
+  "project_dir": "c:\\xampp\\htdocs\\socialmidia\\ccrn\\2026\\Novembro\\14-kpop-evento-ccrn",
+  "clips": [
+    {
+      "id": "c1",
+      "file": "20260920_171407.mp4",
+      "path": "c:\\Users\\nyshi\\Desktop\\Videos CCRN\\20260920_171407.mp4",
+      "duration": 1227.09,
+      "width": 1080,
+      "height": 1920,
+      "fps": 120.0,
+      "audio_channels": 2
+    },
+    {
+      "id": "c2",
+      "file": "20260920_173500.mp4",
+      "path": "c:\\Users\\nyshi\\Desktop\\Videos CCRN\\20260920_173500.mp4",
+      "duration": 336.0,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "audio_channels": 2
+    }
+  ]
+}
