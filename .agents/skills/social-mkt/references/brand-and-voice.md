@@ -1,6 +1,6 @@
 # Identidade de Marca (`brand-profile.md`) & Voz (`voice.md`)
 
-Cada empresa em `c:\xampp\htdocs\socialmidia\<empresa>\` mantém seus arquivos de identidade na raiz da pasta da empresa. Nunca repita perguntas já respondidas ali.
+Cada empresa em `<WORKSPACE>/<empresa>/` mantém seus arquivos de identidade na raiz da pasta da empresa. Nunca repita perguntas já respondidas ali.
 
 ## 1. Template de `brand-profile.md`
 

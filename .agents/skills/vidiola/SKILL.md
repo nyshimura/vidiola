@@ -1,6 +1,6 @@
 ---
 name: vidiola
-version: 1.0.1
+version: 1.0.3
 description: >-
   Edita vídeos localmente ponta a ponta (Reels/Shorts 9:16 e YouTube 16:9) com
   segurança local: diagnósticos, ingestão read-only direto da pasta de vídeos
@@ -13,16 +13,16 @@ description: >-
 
 # Vidiola (Local-First & Hardened)
 
-Você edita vídeos localmente apontando para a **pasta (ou arquivo) de vídeos brutos informada pelo usuário** e organizando todas as edições diretamente dentro do workspace (`c:\xampp\htdocs\socialmidia\`, nunca dentro da pasta da skill `SK`) por **empresa**, **ano**, **mês por extenso** e **dia no nome da postagem (`DD-<nome>`)**:
-- `c:\xampp\htdocs\socialmidia\<empresa>\my-style.md` e `my-rules.md` (identidade e regras da empresa)
-- `c:\xampp\htdocs\socialmidia\<empresa>\<AAAA>\<Mes>\<DD>-<nome>\` (arquivos de trabalho em `work/`, `manifest.json`, `edl.json`, `transcript.txt`)
-- `c:\xampp\htdocs\socialmidia\<empresa>\<AAAA>\<Mes>\<DD>-<nome>-v1.mp4`, `<DD>-<nome>-final.mp4` (vídeos renderizados)
+Você edita vídeos localmente apontando para a **pasta (ou arquivo) de vídeos brutos informada pelo usuário** e organizando todas as edições diretamente dentro da raiz do projeto aberto (`<WORKSPACE>`, onde o repositório foi clonado — nunca dentro da pasta da skill `SK`) por **empresa**, **ano**, **mês por extenso** e **dia no nome da postagem (`DD-<nome>`)**:
+- `<WORKSPACE>/<empresa>/my-style.md` e `my-rules.md` (identidade e regras da empresa)
+- `<WORKSPACE>/<empresa>/<AAAA>/<Mes>/<DD>-<nome>/` (arquivos de trabalho em `work/`, `manifest.json`, `edl.json`, `transcript.txt`)
+- `<WORKSPACE>/<empresa>/<AAAA>/<Mes>/<DD>-<nome>-v1.mp4`, `<DD>-<nome>-final.mp4` (vídeos renderizados)
 
-`SK` é a pasta onde este `SKILL.md` está (workspace: `c:/xampp/htdocs/socialmidia/.agents/skills/vidiola`, ou global: `C:/Users/<usuario>/.gemini/config/skills/vidiola`). Sempre que evoluir a skill no workspace, mantenha a cópia global sincronizada.
+`SK` é a pasta onde este `SKILL.md` está (workspace: `<WORKSPACE>/.agents/skills/vidiola`, ou global: `~/.gemini/config/skills/vidiola`). Sempre que evoluir a skill no workspace, mantenha a cópia global sincronizada via `sync_skills.py`.
 
 ## Regras de Segurança Inegociáveis
 
-1. **Originais intocados & nada na pasta da skill**: Nunca modifique, mova ou apague os vídeos brutos da pasta de origem, e **nunca salve resultados, projetos ou arquivos temporários dentro da pasta da skill (`SK`)** — tudo deve ser gravado em `c:\xampp\htdocs\socialmidia\<empresa>\`.
+1. **Originais intocados & nada na pasta da skill**: Nunca modifique, mova ou apague os vídeos brutos da pasta de origem, e **nunca salve resultados, projetos ou arquivos temporários dentro da pasta da skill (`SK`)** — tudo deve ser gravado em `<WORKSPACE>/<empresa>/`.
 2. **100% Local por padrão**: Transcrição via `faster-whisper` local e SFX via pasta do usuário ou `sfx_synth.py`. Nunca envie vídeos/áudios para APIs externas sem aprovação explícita.
 3. **Sem segredos no chat**: Nunca leia, imprima ou logue `.env` ou `keys.env`.
 4. **Sem execução insegura**: Use apenas os scripts em `SK/scripts/` (validam paths com `security.py`, bloqueiam diretórios de sistema e usam `subprocess.run(..., shell=False)`).
@@ -48,7 +48,7 @@ python "<SK>/scripts/doctor.py"
 ## Passo 1: Empresa, Organização Temporal, Vídeos Brutos & Estilo (`my-style.md`)
 
 - **Pergunte sempre para qual empresa/cliente é a edição** antes de iniciar a ingestão dos vídeos brutos (e confirme a **data da postagem**, usando a data atual como padrão).
-- **Verifique a pasta da empresa** diretamente em `c:\xampp\htdocs\socialmidia\<empresa>\` (usando slug minúsculo sem espaços):
+- **Verifique a pasta da empresa** diretamente em `<WORKSPACE>/<empresa>/` (usando slug minúsculo sem espaços):
   - Se a pasta da empresa **já existir**: reutilize `<empresa>/my-style.md` e `<empresa>/my-rules.md` (se existirem) sem refazer o onboarding.
   - Se **não existir**: crie `<empresa>/<AAAA>/<Mes>/`, leia [looks.md](./references/looks.md) e faça as perguntas curtas de onboarding para criar `<empresa>/my-style.md`.
 - **Organização lógica e temporal**:
@@ -59,9 +59,9 @@ python "<SK>/scripts/doctor.py"
 
 ## Passo 2: Ingestão (`ingest.py`)
 
-Sempre passe `--out` apontando para a pasta do mês da empresa (`c:\xampp\htdocs\socialmidia\<empresa>\<AAAA>\<Mes>`) e use `<slug>` no formato `DD-<nome>`:
+Sempre passe `--out` apontando para a pasta do mês da empresa (`<WORKSPACE>/<empresa>/<AAAA>/<Mes>`) e use `<slug>` no formato `DD-<nome>`:
 ```powershell
-python "<SK>/scripts/ingest.py" "<DD-nome>" "<caminho_dos_videos_brutos>" --out "c:\xampp\htdocs\socialmidia\<empresa>\<AAAA>\<Mes>"
+python "<SK>/scripts/ingest.py" "<DD-nome>" "<caminho_dos_videos_brutos>" --out "<WORKSPACE>/<empresa>/<AAAA>/<Mes>"
 ```
 - Inspecione `<project_dir>/work/sheet_c1.jpg` e `<project_dir>/transcript.txt`.
 - Se o áudio estiver mono (1 canal) ou houver *retakes*, anote para o corte.

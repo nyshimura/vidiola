@@ -17,7 +17,7 @@ Quando `.env` não existir ou estiver sem tokens:
 ## 2. Fluxo Obrigatório de Segurança
 
 1. **Sempre gerar prévia primeiro**: nunca publique ou agende sem mostrar mídia + legenda + data/hora e receber confirmação explícita do usuário.
-2. **Credenciais isoladas**: tokens ficam em `c:\xampp\htdocs\socialmidia\.env` (nunca em `post.md`, `SKILL.md` ou logs).
+2. **Credenciais isoladas**: tokens ficam em `<WORKSPACE>/.env` (nunca em `post.md`, `SKILL.md` ou logs).
 
 ## 2. Conexões Diretas Suportadas
 

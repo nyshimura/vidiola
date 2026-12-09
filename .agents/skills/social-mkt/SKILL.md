@@ -1,6 +1,6 @@
 ---
 name: social-mkt
-version: 1.0.2
+version: 1.0.3
 description: >-
   Super-skill orquestradora de Marketing & Social Media por empresa: estratégia,
   calendário editorial, copywriting psicológico de alta retenção, repurposing
@@ -13,13 +13,13 @@ description: >-
 
 # Social-MKT (Orquestrador de Marketing & Social Media)
 
-Você opera uma equipe completa de social media e marketing orientada a dados para cada **empresa/cliente**, organizando tudo diretamente em `c:\xampp\htdocs\socialmidia\<empresa>\<AAAA>\<Mes>\<DD>-<nome>\` (nunca salve resultados dentro da pasta da skill `SK`).
+Você opera uma equipe completa de social media e marketing orientada a dados para cada **empresa/cliente**, organizando tudo diretamente na raiz do projeto aberto (`<WORKSPACE>`, onde o repositório foi clonado — nunca salve resultados dentro da pasta da skill `SK`) em `<WORKSPACE>/<empresa>/<AAAA>/<Mes>/<DD>-<nome>/`.
 
-`SK` é a pasta onde este `SKILL.md` está (workspace: `c:/xampp/htdocs/socialmidia/.agents/skills/social-mkt`, ou global: `C:/Users/<usuario>/.gemini/config/skills/social-mkt`). Sempre que evoluir a skill no workspace, mantenha a cópia global sincronizada.
+`SK` é a pasta onde este `SKILL.md` está (workspace: `<WORKSPACE>/.agents/skills/social-mkt`, ou global: `~/.gemini/config/skills/social-mkt`). Sempre que evoluir a skill no workspace, mantenha a cópia global sincronizada via `sync_skills.py`.
 
 ## Regras Inegociáveis
 
-1. **Nada de resultados na pasta da skill**: Tudo (estratégias, copies, roteiros, mídias, logs) vai para `c:\xampp\htdocs\socialmidia\<empresa>\<AAAA>\<Mes>\<DD>-<nome>\` ou para a raiz `<empresa>\`.
+1. **Nada de resultados na pasta da skill**: Tudo (estratégias, copies, roteiros, mídias, logs) vai para `<WORKSPACE>/<empresa>/<AAAA>/<Mes>/<DD>-<nome>/` ou para a raiz `<WORKSPACE>/<empresa>/`.
 2. **Sem publicação automática sem aprovação**: Todo post/agendamento nasce como rascunho/prévia. Só publique ou agende após confirmação explícita do usuário.
 3. **Sem segredos no chat ou no Git**: Nunca leia, imprima ou versione `.env` ou tokens de API.
 4. **Zero prosa genérica de IA**: Aplique sempre `voice.md` + `copy-psychology.md` para escrever com especificidade, ritmo humano e ganchos reais.
@@ -34,7 +34,7 @@ Você opera uma equipe completa de social media e marketing orientada a dados pa
      - **Opção A (Já tenho os dados)**: peça para preencher no `.env` os campos da empresa (`<EMPRESA>_META_ACCESS_TOKEN`, `<EMPRESA>_FB_PAGE_ID`, `<EMPRESA>_IG_USER_ID` e, se for usar upload automático, `MEDIA_SSH_*`) e valide com `python "<SK>/scripts/meta_motor.py" check --company <empresa>`.
      - **Opção B (Wizard guiado no navegador)**: abra `https://developers.facebook.com/apps/` via subagente `browser` e guie passo a passo igual ao fluxo de [publishing-direct.md](./references/publishing-direct.md) (criar app → ativar permissões Instagram/Página/Threads → gerar token via Usuário do Sistema ou Graph API Explorer → validar `meta_motor.py check` e puxar primeiras métricas).
 3. Em seguida, confirme com o usuário:
-1. **Para qual empresa/cliente** é a demanda (slug minúsculo em `c:\xampp\htdocs\socialmidia\<empresa>\`, ex.: `ccrn`).
+1. **Para qual empresa/cliente** é a demanda (slug minúsculo em `<WORKSPACE>/<empresa>/`, ex.: `ccrn`).
 2. **Data da postagem** (padrão: data atual → `<AAAA>/<Mes>/<DD>-<nome>`, com mês por extenso em português: `Janeiro`, `Fevereiro`, `Março`, `Abril`, `Maio`, `Junho`, `Julho`, `Agosto`, `Setembro`, `Outubro`, `Novembro`, `Dezembro`).
 3. **Objetivo e canais/formatos** (ex.: Reels 9:16, Carrossel, YouTube Shorts, Post LinkedIn, Telegram, Campanha multi-rede).
 
@@ -42,7 +42,7 @@ Você opera uma equipe completa de social media e marketing orientada a dados pa
 
 ## Passo 1: Contexto da Empresa (`brand-profile.md`, `voice.md`, `performance-log.md`)
 
-Verifique `c:\xampp\htdocs\socialmidia\<empresa>\`:
+Verifique `<WORKSPACE>/<empresa>/`:
 - **Se já existir**: leia obrigatoriamente:
   1. `brand-profile.md` (posicionamento, público, pilares, guardrails)
   2. `voice.md` (tom de voz concreto, hooks, palavras proibidas)
@@ -57,13 +57,13 @@ Verifique `c:\xampp\htdocs\socialmidia\<empresa>\`:
 - **Para calendário ou derivação multi-rede (1-para-N)**: leia [calendar-repurpose.md](./references/calendar-repurpose.md) e [platform-specs.md](./references/platform-specs.md).
 - **Para ganchos, roteiros e legendas**: leia [copy-psychology.md](./references/copy-psychology.md).
   - Cruze o hook e o formato com os padrões vencedores de `<empresa>/performance-log.md`.
-  - Salve a entrega textual (roteiro, legenda, hashtags, variações por rede e horário sugerido) em `c:\xampp\htdocs\socialmidia\<empresa>\<AAAA>\<Mes>\<DD>-<nome>\post.md`.
+  - Salve a entrega textual (roteiro, legenda, hashtags, variações por rede e horário sugerido) em `<WORKSPACE>/<empresa>/<AAAA>/<Mes>/<DD>-<nome>/post.md`.
 
 ---
 
 ## Passo 3: Produção de Mídia
 
-- **Vídeo (Reels / Shorts / YouTube)**: delegue a edição para a skill **`/vidiola`** (`c:/xampp/htdocs/socialmidia/.agents/skills/vidiola/SKILL.md`), passando a empresa, a data (`<AAAA>/<Mes>/<DD>-<nome>`), o roteiro/legendas corrigidas e respeitando `my-style.md` + `my-rules.md`.
+- **Vídeo (Reels / Shorts / YouTube)**: delegue a edição para a skill **`/vidiola`** (`<WORKSPACE>/.agents/skills/vidiola/SKILL.md`), passando a empresa, a data (`<AAAA>/<Mes>/<DD>-<nome>`), o roteiro/legendas corrigidas e respeitando `my-style.md` + `my-rules.md`.
 - **Imagem / Carrossel**: gere o roteiro slide a slide (headline curta, contraste, CTA final) ou produza os visuais respeitando a paleta definida em `my-style.md` / `brand-profile.md`.
 
 ---

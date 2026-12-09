@@ -1,6 +1,6 @@
 # Métricas & Aprendizado Contínuo (`performance-log.md`)
 
-Cada empresa possui `c:\xampp\htdocs\socialmidia\<empresa>\performance-log.md` para fechar o ciclo entre **publicar → medir → melhorar**.
+Cada empresa possui `<WORKSPACE>/<empresa>/performance-log.md` para fechar o ciclo entre **publicar → medir → melhorar**.
 
 ## 1. Template de `performance-log.md`
 
