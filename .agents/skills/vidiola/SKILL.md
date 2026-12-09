@@ -1,6 +1,6 @@
 ---
 name: vidiola
-version: 1.0.0
+version: 1.0.1
 description: >-
   Edita vídeos localmente ponta a ponta (Reels/Shorts 9:16 e YouTube 16:9) com
   segurança local: diagnósticos, ingestão read-only direto da pasta de vídeos
@@ -30,7 +30,7 @@ Você edita vídeos localmente apontando para a **pasta (ou arquivo) de vídeos 
 
 ## Passo 0: Pré-voo Obrigatório (Versão & `doctor.py`)
 
-1. **Checagem de versão da skill**: compare o campo `version:` deste `SKILL.md` no workspace (`.agents/skills/vidiola/SKILL.md`) com a cópia global (`C:/Users/<usuario>/.gemini/config/skills/vidiola/SKILL.md`) e, se o repositório tiver Git configurado, verifique se há commits mais novos no remoto (`git status -sb`). Se houver divergência ou versão desatualizada, avise o usuário e sincronize antes de prosseguir.
+1. **Auto-sync obrigatório da skill**: execute `python ".agents/skills/social-mkt/scripts/sync_skills.py"` (ou via caminho completo em `<SK>/../../social-mkt/scripts/sync_skills.py`) para puxar atualizações do GitHub e manter a cópia global (`~/.gemini/config/skills/`) sempre na última versão.
 2. **Sempre execute `doctor.py` antes de qualquer ingestão ou edição**, mesmo que já tenha rodado antes:
 ```powershell
 python "<SK>/scripts/doctor.py"

@@ -1,6 +1,6 @@
 ---
 name: social-mkt
-version: 1.0.0
+version: 1.0.1
 description: >-
   Super-skill orquestradora de Marketing & Social Media por empresa: estratégia,
   calendário editorial, copywriting psicológico de alta retenção, repurposing
@@ -28,7 +28,7 @@ Você opera uma equipe completa de social media e marketing orientada a dados pa
 
 ## Passo 0: Checagem de Versão, Empresa, Data e Canal
 
-1. **Checagem de versão da skill**: antes de começar, compare `version:` do `SKILL.md` no workspace (`.agents/skills/social-mkt/SKILL.md`) com a cópia global (`C:/Users/<usuario>/.gemini/config/skills/social-mkt/SKILL.md`) e, se houver Git configurado, verifique se há atualização no remoto (`git status -sb`). Se alguma cópia estiver atrás, avise o usuário e sincronize primeiro.
+1. **Auto-sync obrigatório da skill**: execute `python "<SK>/scripts/sync_skills.py"` para puxar atualizações do GitHub e manter a cópia global (`~/.gemini/config/skills/`) sempre na última versão.
 2. Em seguida, confirme com o usuário:
 1. **Para qual empresa/cliente** é a demanda (slug minúsculo em `c:\xampp\htdocs\socialmidia\<empresa>\`, ex.: `ccrn`).
 2. **Data da postagem** (padrão: data atual → `<AAAA>/<Mes>/<DD>-<nome>`, com mês por extenso em português: `Janeiro`, `Fevereiro`, `Março`, `Abril`, `Maio`, `Junho`, `Julho`, `Agosto`, `Setembro`, `Outubro`, `Novembro`, `Dezembro`).
