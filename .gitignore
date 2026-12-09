@@ -5,6 +5,10 @@ projects/
 my-sounds/
 *.mp4
 
+# Client folders (kept local only)
+ccrn/
+tpc/
+
 # Secrets & tokens
 .env
 .env.*
