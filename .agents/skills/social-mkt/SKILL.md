@@ -1,6 +1,6 @@
 ---
 name: social-mkt
-version: 1.0.1
+version: 1.0.2
 description: >-
   Super-skill orquestradora de Marketing & Social Media por empresa: estratégia,
   calendário editorial, copywriting psicológico de alta retenção, repurposing
@@ -26,10 +26,14 @@ Você opera uma equipe completa de social media e marketing orientada a dados pa
 
 ---
 
-## Passo 0: Checagem de Versão, Empresa, Data e Canal
+## Passo 0: Auto-Sync, Wizard de Primeira Instalação (.env / Meta) & Empresa
 
 1. **Auto-sync obrigatório da skill**: execute `python "<SK>/scripts/sync_skills.py"` para puxar atualizações do GitHub e manter a cópia global (`~/.gemini/config/skills/`) sempre na última versão.
-2. Em seguida, confirme com o usuário:
+2. **Wizard de Primeira Instalação (pós-clone)**: verifique se `.env` existe na raiz do workspace e possui ao menos um token preenchido:
+   - Se `.env` **não existir** (recém-clonado), crie a partir de `.env.example` (sem exibir segredos) e pergunte ao usuário:
+     - **Opção A (Já tenho os dados)**: peça para preencher no `.env` os campos da empresa (`<EMPRESA>_META_ACCESS_TOKEN`, `<EMPRESA>_FB_PAGE_ID`, `<EMPRESA>_IG_USER_ID` e, se for usar upload automático, `MEDIA_SSH_*`) e valide com `python "<SK>/scripts/meta_motor.py" check --company <empresa>`.
+     - **Opção B (Wizard guiado no navegador)**: abra `https://developers.facebook.com/apps/` via subagente `browser` e guie passo a passo igual ao fluxo de [publishing-direct.md](./references/publishing-direct.md) (criar app → ativar permissões Instagram/Página/Threads → gerar token via Usuário do Sistema ou Graph API Explorer → validar `meta_motor.py check` e puxar primeiras métricas).
+3. Em seguida, confirme com o usuário:
 1. **Para qual empresa/cliente** é a demanda (slug minúsculo em `c:\xampp\htdocs\socialmidia\<empresa>\`, ex.: `ccrn`).
 2. **Data da postagem** (padrão: data atual → `<AAAA>/<Mes>/<DD>-<nome>`, com mês por extenso em português: `Janeiro`, `Fevereiro`, `Março`, `Abril`, `Maio`, `Junho`, `Julho`, `Agosto`, `Setembro`, `Outubro`, `Novembro`, `Dezembro`).
 3. **Objetivo e canais/formatos** (ex.: Reels 9:16, Carrossel, YouTube Shorts, Post LinkedIn, Telegram, Campanha multi-rede).
