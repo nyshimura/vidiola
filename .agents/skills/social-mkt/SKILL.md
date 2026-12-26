@@ -74,8 +74,9 @@ Leia [publishing-direct.md](./references/publishing-direct.md).
 1. Apresente ao usuário a prévia completa: **mídia final + legenda + hashtags + rede + data/horário sugerido**.
 2. Aguarde aprovação explícita.
 3. Após aprovado:
-   - Se a conexão direta via API oficial (Meta Graph API, YouTube Data API v3, Telegram Bot API, etc.) estiver configurada no `.env`, execute o envio/agendamento e registre o ID/link em `post.md`.
-   - Caso contrário, deixe o pacote pronto na pasta `<DD>-<nome>/` e oriente a configuração se o usuário desejar automatizar.
+   - Se a conexão direta via API oficial (Meta Graph API, YouTube Data API v3, Telegram Bot API, etc.) estiver configurada no `.env`, execute o envio/agendamento via `meta_motor.py` (com suporte a token por empresa ou `META_MASTER_ACCESS_TOKEN` único para múltiplos portfólios compartilhados) e registre o ID/link em `post.md`.
+   - Para agendamento no Instagram (que não possui `scheduled_publish_time` nativo na Graph API), utilize fila local + agendador do sistema/automação (ou cron em servidor próprio, se configurado).
+   - Caso contrário, deixe o pacote pronto na pasta `<DD>-<nome>/` e oriente a configuração via Wizard.
 
 ---
 

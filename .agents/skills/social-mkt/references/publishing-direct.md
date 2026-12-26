@@ -22,12 +22,11 @@ Quando `.env` não existir ou estiver sem tokens:
 ## 2. Conexões Diretas Suportadas
 
 ### A. Meta Graph API (Instagram, Facebook e Threads) — Gratuita
-- **Pré-requisitos**: Conta Instagram Profissional (Business/Creator) vinculada a uma Página do Facebook + App no **Meta for Developers** com permissões `instagram_basic`, `instagram_content_publish`, `instagram_manage_insights`, `pages_read_engagement`.
-- **Variáveis no `.env`**: `META_ACCESS_TOKEN`, `IG_USER_ID`, `FB_PAGE_ID`.
+- **Pré-requisitos**: Conta Instagram Profissional (Business/Creator) vinculada a uma Página do Facebook + App no **Meta for Developers** com permissões `instagram_basic`, `instagram_content_publish`, `instagram_manage_insights`, `pages_read_engagement`, `pages_manage_posts`.
+- **Variáveis no `.env`**: `META_MASTER_ACCESS_TOKEN` (opcional, token único de Usuário do Sistema para múltiplos portfólios compartilhados como Parceiro) ou `<EMPRESA>_META_ACCESS_TOKEN`, `<EMPRESA>_IG_USER_ID`, `<EMPRESA>_FB_PAGE_ID`.
 - **Como funciona**:
-  1. `POST /{ig-user-id}/media` (envia `video_url` ou `image_url` + `caption`, `media_type=REELS`).
-  2. Verifica status do container (`FINISHED`).
-  3. `POST /{ig-user-id}/media_publish` (ou agenda via fila local / Windows Task Scheduler).
+  1. **Facebook (`publish-fb`):** envia e agenda nativamente na Meta via `--schedule "YYYY-MM-DDTHH:MM:SS-03:00"`.
+  2. **Instagram (`publish-ig`):** `POST /{ig-user-id}/media` (envia `video_url` ou `image_url` + `caption`, `media_type=REELS`) → aguarda status `FINISHED` → `POST /{ig-user-id}/media_publish` (agendado via fila local + agendador/automação ou cron em servidor próprio).
 - **Métricas**: `GET /{ig-media-id}/insights?metric=reach,saved,shares,likes,comments,total_interactions`.
 
 ### B. YouTube Data API v3 + Analytics API — Gratuita

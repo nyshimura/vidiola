@@ -71,11 +71,11 @@ def graph_request(endpoint: str, token: str, method: str = "GET", params: dict |
 
 def get_company_creds(env: dict[str, str], company: str) -> tuple[str, str, str]:
     prefix = company.strip().upper().replace("-", "_")
-    token = env.get(f"{prefix}_META_ACCESS_TOKEN", "")
+    token = env.get(f"{prefix}_META_ACCESS_TOKEN", "") or env.get("META_MASTER_ACCESS_TOKEN", "")
     page_id = env.get(f"{prefix}_FB_PAGE_ID", "")
     ig_id = env.get(f"{prefix}_IG_USER_ID", "")
     if not token:
-        raise SystemExit(f"ERRO: {prefix}_META_ACCESS_TOKEN está vazio no .env")
+        raise SystemExit(f"ERRO: {prefix}_META_ACCESS_TOKEN (ou META_MASTER_ACCESS_TOKEN) está vazio no .env")
     return token, page_id, ig_id
 
 
@@ -93,10 +93,11 @@ def resolve_ig_id(token: str, page_id: str, ig_id: str) -> tuple[str, dict]:
 
 
 def ssh_config(env: dict[str, str]) -> tuple[str, str, str, str, str, str]:
+    import os
     user = env.get("MEDIA_SSH_USER", "")
     host = env.get("MEDIA_SSH_HOST", "")
     port = env.get("MEDIA_SSH_PORT", "22")
-    key = env.get("MEDIA_SSH_KEY", "")
+    key = os.environ.get("MEDIA_SSH_KEY") or env.get("MEDIA_SSH_KEY", "")
     remote_dir = env.get("MEDIA_REMOTE_DIR", "public_html/sm").rstrip("/")
     base_url = env.get("MEDIA_BASE_URL", "").rstrip("/")
     if not (user and host and base_url):
@@ -264,6 +265,15 @@ def cmd_publish_ig(
             delete_remote_files(env, remote_paths)
 
 
+def resolve_page_token(token: str, page_id: str) -> str:
+    """Obtém o Page Access Token a partir do token de usuário/sistema quando disponível."""
+    try:
+        res = graph_request(page_id, token, params={"fields": "access_token"})
+        return res.get("access_token") or token
+    except Exception:
+        return token
+
+
 def cmd_publish_fb(
     env: dict[str, str],
     company: str,
@@ -276,6 +286,7 @@ def cmd_publish_fb(
     token, page_id, _ = get_company_creds(env, company)
     if not page_id:
         raise SystemExit("ERRO: FB_PAGE_ID não configurado no .env")
+    page_token = resolve_page_token(token, page_id)
     remote_paths: list[str] = []
     media_url = url
     if file_path:
@@ -292,14 +303,14 @@ def cmd_publish_fb(
         if media_url and media_url.lower().endswith((".mp4", ".mov")):
             params["file_url"] = media_url
             params["description"] = caption
-            res = graph_request(f"{page_id}/videos", token, method="POST", params=params)
+            res = graph_request(f"{page_id}/videos", page_token, method="POST", params=params)
         elif media_url:
             params["url"] = media_url
             params["caption"] = caption
-            res = graph_request(f"{page_id}/photos", token, method="POST", params=params)
+            res = graph_request(f"{page_id}/photos", page_token, method="POST", params=params)
         else:
             params["message"] = caption
-            res = graph_request(f"{page_id}/feed", token, method="POST", params=params)
+            res = graph_request(f"{page_id}/feed", page_token, method="POST", params=params)
         print(json.dumps({"status": "SCHEDULED" if schedule_iso else "PUBLISHED", "response": res}, indent=2))
         return 0
     finally:
